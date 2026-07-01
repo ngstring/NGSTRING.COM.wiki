@@ -1,6 +1,6 @@
 _**Natural gut guitar strings offer musicians an unparalleled blend of history, tone, and expressive feel. While they require more care and investment, their unique sound continues to inspire dedicated players worldwide.**_
 
-![alt](https://gitlab.com/ngstring.com/ngstring/-/wikis/uploads/e0fc88505cccddb6a0a1f4f47ef90553/imgi_3_Untitled_500_x_600_px.png)
+![alt](https://gitlab.com/ngstring.com/ngstring/-/wikis/uploads/830fb5b9cd816d38861548e4234b4775/imgi_3_bass-guitarweb_3fd61c20-52bd-4f17-a302-6c3d25e91209.jpg)
 
 Walk into any music shop and you'll see walls of steel, nylon, and composite guitar strings. Yet, ask a classical guitar virtuoso or a seasoned luthier about their personal favorites, and you’re likely to hear passionate praise for [**Natural Gut Guitar Strings**](https://ngstring.com/). What’s the secret behind these legendary strings? Are they just a nostalgic relic, or do they genuinely outperform modern materials in tone and playability?
 
